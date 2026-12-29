@@ -1,0 +1,126 @@
+{
+ "updated": "2026-12-29T18:27:18+00:00",
+ "sources": [
+  "Claude Code updates",
+  "OpenAI",
+  "Google AI",
+  "Hugging Face",
+  "Simon Willison",
+  "TechCrunch"
+ ],
+ "failed": [],
+ "items": [
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "date": "2026-12-29T16:05:00+00:00",
+   "preview": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "date": "2026-12-29T15:45:00+00:00",
+   "preview": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI",
+   "date": "2026-12-29T15:00:00+00:00",
+   "preview": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "date": "2026-12-29T15:00:00+00:00",
+   "preview": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "date": "2026-12-28T22:30:28+00:00",
+   "preview": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "date": "2026-12-28T21:27:00+00:00",
+   "preview": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "date": "2026-12-28T16:00:00+00:00",
+   "preview": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+  },
+  {
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "date": "2026-12-27T11:54:04+00:00",
+   "preview": ""
+  },
+  {
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison",
+   "date": "2026-12-26T05:10:47+00:00",
+   "preview": ""
+  },
+  {
+   "title": "Claude Code 2.1.358",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-358",
+   "source": "Claude Code updates",
+   "date": "2026-12-24T06:08:36+00:00",
+   "preview": ""
+  },
+  {
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "source": "Simon Willison",
+   "date": "2026-12-23T10:29:47+00:00",
+   "preview": ""
+  },
+  {
+   "title": "Claude Code 2.1.357",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-357",
+   "source": "Claude Code updates",
+   "date": "2026-12-23T06:09:02+00:00",
+   "preview": ""
+  },
+  {
+   "title": "Claude Code 2.1.356",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-356",
+   "source": "Claude Code updates",
+   "date": "2026-12-23T00:11:12+00:00",
+   "preview": ""
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI",
+   "date": "2026-12-23T00:00:00+00:00",
+   "preview": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI",
+   "date": "2026-12-23T00:00:00+00:00",
+   "preview": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "date": "2026-12-22T19:00:00+00:00",
+   "preview": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  }
+ ]
+}

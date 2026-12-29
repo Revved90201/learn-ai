@@ -1,0 +1,124 @@
+/* learn tab only. Every rule starts with [data-tab="learn"] or [data-tab="lesson"]. */
+
+/* ---------- home ---------- */
+[data-tab="learn"] .bento{width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+[data-tab="learn"] .c{text-align:center}
+[data-tab="learn"] .c .m{margin-top:4px}
+[data-tab="learn"] .warn{margin:-8px 0 20px}
+[data-tab="learn"] .art svg{height:auto}
+[data-tab="learn"] .stack{overflow:visible}
+[data-tab="learn"] .stack text{font-size:1rem;font-weight:500}
+[data-tab="learn"] .art text{font-weight:500}
+/* smaller widths: center the blocks and their labels as one group */
+@media(max-width:1000px){
+  [data-tab="learn"] .stack{transform:translateX(-39px)}
+}
+/* very narrow phones: keep the picture (and its labels) full size */
+@media(max-width:359px){
+  [data-tab="learn"] .c{padding:22px 16px}
+  [data-tab="learn"] .stack{flex:none;max-width:none;width:290px}
+}
+@media(min-width:821px){
+  [data-tab="learn"] .bento{grid-template-columns:1fr 1.35fr 1fr}
+  [data-tab="learn"] .c{grid-row:1}
+  [data-tab="learn"] .quiz{grid-column:1}
+  [data-tab="learn"] .c.main{grid-column:2}
+  [data-tab="learn"] .news{grid-column:3}
+}
+
+/* all lessons: one fold-out per level, one card per lesson */
+[data-tab="learn"] .all{width:100%;margin-top:44px}
+[data-tab="learn"] details{margin-top:14px;border:1px solid var(--line);border-radius:20px}
+[data-tab="learn"] summary{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:76px;padding:12px 48px;cursor:pointer;list-style:none;position:relative;border-radius:20px}
+[data-tab="learn"] summary::-webkit-details-marker{display:none}
+[data-tab="learn"] summary::after{content:"";position:absolute;right:24px;top:50%;width:10px;height:10px;margin-top:-8px;border:solid var(--coral);border-width:0 2px 2px 0;transform:rotate(45deg)}
+[data-tab="learn"] details[open] summary::after{margin-top:-3px;transform:rotate(225deg)}
+[data-tab="learn"] .all ul{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:4px 12px 12px}
+[data-tab="learn"] .all .c{padding:20px 16px 12px}
+[data-tab="learn"] .all .cube{width:76px;margin-bottom:12px}
+[data-tab="learn"] .all .cube text{font-size:25px;transform:translateY(3px)}
+[data-tab="learn"] h3{font-size:1.1875rem;line-height:1.3;font-weight:500;text-wrap:balance}
+[data-tab="learn"] .all .links{display:flex;flex-wrap:wrap;justify-content:center;margin-top:auto;padding-top:6px}
+@media(min-width:600px){[data-tab="learn"] .all ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){[data-tab="learn"] .all ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* ---------- lesson: progress bar and text size ---------- */
+[data-tab="lesson"] .top{flex:none;display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:10px;width:100%;max-width:640px;margin:8px auto 0;padding:0 14px}
+[data-tab="lesson"] .bar{grid-column:2;display:flex;gap:6px}
+[data-tab="lesson"] .bar i{flex:1;height:4px;border-radius:2px;background:#2c2c2f}
+[data-tab="lesson"] .bar .f{background:var(--coral)}
+[data-tab="lesson"] .ib{width:48px;height:48px;border:0;border-radius:12px;background:none;color:var(--mute);font-size:1.125rem;font-weight:600}
+
+/* ---------- lesson: the part that scrolls ---------- */
+[data-tab="lesson"] .lesson{justify-content:safe center;gap:16px;padding-top:8px;padding-bottom:36px;font-size:1.3rem;line-height:1.42;
+  background:radial-gradient(60% 46% at 50% 54%,rgba(255,95,61,.12),transparent 72%);
+  -webkit-mask-image:linear-gradient(#000 calc(100% - 36px),transparent);mask-image:linear-gradient(#000 calc(100% - 36px),transparent)}
+[data-tab="lesson"] .try-screen{background:none}
+[data-tab="lesson"] .lesson>*{flex:none}
+[data-tab="lesson"] .lesson>p{max-width:32em;overflow-wrap:anywhere}
+[data-tab="lesson"] .lesson .m{line-height:1.45}
+[data-tab="lesson"] .lesson .link{font-size:1rem}
+[data-tab="lesson"] .pic{width:138px;height:auto}
+[data-tab="lesson"] .r{text-wrap:balance}
+[data-tab="lesson"] .fb{scroll-margin-bottom:40px}
+
+/* "How it answers": numbered blocks */
+[data-tab="lesson"] .flow{list-style:none;display:flex;flex-direction:column;gap:18px;margin-top:4px}
+[data-tab="lesson"] .flow li{display:flex;flex-direction:column;align-items:center;gap:8px}
+[data-tab="lesson"] .flow .cube{width:84px}
+[data-tab="lesson"] .flow span{max-width:16em;text-wrap:balance}
+
+/* "Now try it" */
+[data-tab="lesson"] .try-screen{gap:12px}
+[data-tab="lesson"] .lesson .c{max-width:600px;padding:18px 18px 6px;text-align:center}
+[data-tab="lesson"] .links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px}
+
+[data-tab="lesson"] .code{width:100%;max-width:600px;padding:14px 16px;border:1px solid var(--edge);border-radius:12px;background:#000;font:500 1.0625rem/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+[data-tab="lesson"] .todo{list-style:none;gap:12px;padding-bottom:18px}
+[data-tab="lesson"] .todo li{text-wrap:balance}
+[data-tab="lesson"] .todo b{color:var(--coral);font-weight:600;margin-right:.5em}
+[data-tab="lesson"] .tag{margin:0}
+
+@media(max-width:359px){
+  [data-tab="lesson"] h1{font-size:2.125rem}
+  [data-tab="lesson"] .q{font-size:1.5rem}
+  [data-tab="lesson"] .acts{gap:8px;padding-left:12px;padding-right:12px}
+  [data-tab="lesson"] .acts .btn{padding:8px 6px}
+  [data-tab="lesson"] .acts svg{display:none}
+}
+@media(min-width:821px){
+  [data-tab="lesson"] .top{margin-top:20px;padding:0 20px}
+  [data-tab="lesson"] .flow{flex-direction:row;gap:36px;width:100%;max-width:860px;margin-top:34px}
+  [data-tab="lesson"] .flow li{flex:1 1 0;flex-direction:column;gap:20px;text-align:center}
+  [data-tab="lesson"] .flow .cube{width:160px}
+  [data-tab="lesson"] .flow span{max-width:11em}
+}
+@media(min-width:821px) and (min-height:481px){
+  [data-tab="lesson"] .lesson{font-size:1.5rem;gap:20px}
+  [data-tab="lesson"] .try-screen{gap:14px}
+  [data-tab="lesson"] .lesson .m,[data-tab="lesson"] .lesson .link{font-size:1.0625rem}
+  [data-tab="lesson"] .pic{width:200px}
+  [data-tab="lesson"] .r{font-size:1.25rem;min-height:62px}
+  [data-tab="lesson"] .fb{font-size:1.25rem}
+  [data-tab="lesson"] .acts{padding-top:14px;padding-bottom:32px}
+  [data-tab="lesson"] .acts .btn{min-height:58px;font-size:1.125rem}
+}
+/* shorter Mac windows: tighten so each screen still fits */
+@media(min-width:821px) and (min-height:481px) and (max-height:800px){
+  [data-tab="lesson"] .top{margin-top:8px}
+  [data-tab="lesson"] h1:not(.q){font-size:3rem}
+  [data-tab="lesson"] .lesson,[data-tab="lesson"] .try-screen{gap:12px}
+  [data-tab="lesson"] .pic{width:150px}
+  [data-tab="lesson"] .acts{padding-bottom:20px}
+}
+/* iPhone held sideways */
+@media(max-height:480px){
+  [data-tab="lesson"] .top{margin-top:0}
+  [data-tab="lesson"] .lesson{gap:10px;padding-top:2px;font-size:1.1875rem}
+  [data-tab="lesson"] .pic{display:none}
+  [data-tab="lesson"] .q{font-size:1.375rem}
+  [data-tab="lesson"] .lesson h1 span{display:inline}
+  [data-tab="lesson"] .flow{flex-direction:row;gap:24px;width:100%;margin-top:4px}
+  [data-tab="lesson"] .flow .cube{width:96px}
+  [data-tab="lesson"] .flow li{flex:1 1 0;gap:10px}
+}

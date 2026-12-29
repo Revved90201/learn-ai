@@ -1,0 +1,21 @@
+/* words tab only. Every rule starts with [data-tab="words"]. */
+[data-tab="words"] header{margin-bottom:22px}
+[data-tab="words"] .find{width:100%;max-width:560px;margin-bottom:22px;flex:none}
+[data-tab="words"] label{display:block;margin-bottom:8px;font-weight:600}
+[data-tab="words"] input{width:100%;min-height:58px;padding:8px 18px;border:1px solid var(--edge);border-radius:14px;background:var(--panel);color:var(--ink);font:500 1.25rem var(--font);text-align:center;-webkit-appearance:none;appearance:none}
+[data-tab="words"] #count{margin-top:10px}
+[data-tab="words"] .words{list-style:none;width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:24px}
+[data-tab="words"] .c{padding:16px 20px 20px}
+[data-tab="words"] .c.main{background:radial-gradient(70% 70% at 50% 24%,rgba(255,95,61,.2),transparent 70%),var(--panel)}
+[data-tab="words"] .cube{width:60px;margin-bottom:8px;stroke-width:1.3}
+[data-tab="words"] .cube text{font-size:25px;transform:translateY(3px)}
+[data-tab="words"] h2{margin-bottom:4px;overflow-wrap:anywhere}
+@media(min-width:600px){
+  [data-tab="words"] .words{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:821px){
+  [data-tab="words"] .words{grid-template-columns:repeat(3,minmax(0,1fr))}
+  [data-tab="words"] .c{padding:24px}
+  [data-tab="words"] .cube{width:76px;margin-bottom:14px}
+  [data-tab="words"] h2{margin-bottom:6px}
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Only this app's own files may run or load here. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#070707">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Learn AI">
+<title>Learn AI</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tabs/learn.css">
+<link rel="stylesheet" href="tabs/quiz.css">
+<link rel="stylesheet" href="tabs/news.css">
+<link rel="stylesheet" href="tabs/words.css">
+</head>
+<body>
+<div class="app">
+  <nav aria-label="Main"><a href="#learn">Learn</a><a href="#quiz">Quiz</a><a href="#news">News</a><a href="#words">Words</a></nav>
+  <div id="view"></div>
+</div>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <h2 id="sheet-title"></h2>
+  <div id="sheet-body"></div>
+  <button class="btn go" id="sheet-close">Got it</button>
+</dialog>
+<p id="live" class="sr" role="status"></p>
+<noscript>This app needs JavaScript turned on.</noscript>
+<script src="content.js"></script>
+<script src="lessons/kit.js"></script>
+<script src="lessons/beginner.js"></script>
+<script src="lessons/intermediate.js"></script>
+<script src="lessons/advanced.js"></script>
+<script src="lessons/github.js"></script>
+<script src="core.js"></script>
+<script src="tabs/learn.js"></script>
+<script src="tabs/quiz.js"></script>
+<script src="tabs/news.js"></script>
+<script src="tabs/words.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
