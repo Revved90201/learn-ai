@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:05:33+00:00",
+ "updated": "2026-12-30T07:28:05+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -92,13 +92,6 @@
    "url": "https://code.claude.com/docs/en/changelog#2-1-358",
    "source": "Claude Code updates",
    "date": "2026-12-24T06:08:36+00:00",
-   "preview": ""
-  },
-  {
-   "title": "Claude Code 2.1.357",
-   "url": "https://code.claude.com/docs/en/changelog#2-1-357",
-   "source": "Claude Code updates",
-   "date": "2026-12-23T06:09:02+00:00",
    "preview": ""
   }
  ]
