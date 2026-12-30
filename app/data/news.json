@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:03:35+00:00",
+ "updated": "2026-12-30T16:01:59+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -10,6 +10,13 @@
  ],
  "failed": [],
  "items": [
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "date": "2026-12-30T15:27:00+00:00",
+   "preview": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
   {
    "title": "Quoting Helen Toner",
    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
@@ -58,13 +65,6 @@
    "source": "TechCrunch",
    "date": "2026-12-29T20:15:00+00:00",
    "preview": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
-  },
-  {
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "source": "TechCrunch",
-   "date": "2026-12-29T16:05:00+00:00",
-   "preview": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
   },
   {
    "title": "60 of our biggest announcements in 2026",
