@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:55:02+00:00",
+ "updated": "2026-12-30T13:15:17+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -10,6 +10,13 @@
  ],
  "failed": [],
  "items": [
+  {
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "source": "Simon Willison",
+   "date": "2026-12-30T12:44:22+00:00",
+   "preview": ""
+  },
   {
    "title": "Jarvis",
    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -79,13 +86,6 @@
    "source": "Google AI",
    "date": "2026-12-28T16:00:00+00:00",
    "preview": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
-  },
-  {
-   "title": "Endings and Beginnings",
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-   "source": "Simon Willison",
-   "date": "2026-12-27T11:54:04+00:00",
-   "preview": ""
   },
   {
    "title": "Claude Code 2.1.358",
