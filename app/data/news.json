@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:50:24+00:00",
+ "updated": "2026-12-30T01:21:53+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -10,6 +10,13 @@
  ],
  "failed": [],
  "items": [
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "date": "2026-12-30T00:02:26+00:00",
+   "preview": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+  },
   {
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -37,13 +44,6 @@
    "source": "TechCrunch",
    "date": "2026-12-29T16:05:00+00:00",
    "preview": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-  },
-  {
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "source": "TechCrunch",
-   "date": "2026-12-29T15:45:00+00:00",
-   "preview": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
   },
   {
    "title": "60 of our biggest announcements in 2026",
@@ -100,27 +100,6 @@
    "source": "Claude Code updates",
    "date": "2026-12-23T06:09:02+00:00",
    "preview": ""
-  },
-  {
-   "title": "Claude Code 2.1.356",
-   "url": "https://code.claude.com/docs/en/changelog#2-1-356",
-   "source": "Claude Code updates",
-   "date": "2026-12-23T00:11:12+00:00",
-   "preview": ""
-  },
-  {
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "source": "OpenAI",
-   "date": "2026-12-23T00:00:00+00:00",
-   "preview": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-  },
-  {
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "source": "OpenAI",
-   "date": "2026-12-23T00:00:00+00:00",
-   "preview": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
   }
  ]
 }
