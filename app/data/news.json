@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:56:39+00:00",
+ "updated": "2026-12-31T19:00:35+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -10,6 +10,13 @@
  ],
  "failed": [],
  "items": [
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "date": "2026-12-31T18:30:00+00:00",
+   "preview": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+  },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -58,13 +65,6 @@
    "source": "Simon Willison",
    "date": "2026-12-29T20:24:35+00:00",
    "preview": ""
-  },
-  {
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch",
-   "date": "2026-12-29T20:15:00+00:00",
-   "preview": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
   },
   {
    "title": "60 of our biggest announcements in 2026",
