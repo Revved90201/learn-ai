@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:51:46+00:00",
+ "updated": "2026-12-31T23:48:37+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -10,6 +10,13 @@
  ],
  "failed": [],
  "items": [
+  {
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison",
+   "date": "2026-12-31T23:33:36+00:00",
+   "preview": ""
+  },
   {
    "title": "AI is coming up with math that even experts find strange",
    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -64,13 +71,6 @@
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
    "source": "Hugging Face",
    "date": "2026-12-30T00:00:00+00:00",
-   "preview": ""
-  },
-  {
-   "title": "Datasette video advent calendar retrospective",
-   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-   "source": "Simon Willison",
-   "date": "2026-12-29T20:24:35+00:00",
    "preview": ""
   },
   {
