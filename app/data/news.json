@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:06:41+00:00",
+ "updated": "2026-12-31T07:30:13+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -86,13 +86,6 @@
    "source": "Google AI",
    "date": "2026-12-28T16:00:00+00:00",
    "preview": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
-  },
-  {
-   "title": "Claude Code 2.1.358",
-   "url": "https://code.claude.com/docs/en/changelog#2-1-358",
-   "source": "Claude Code updates",
-   "date": "2026-12-24T06:08:36+00:00",
-   "preview": ""
   }
  ]
 }
