@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:47:44+00:00",
+ "updated": "2027-01-02T01:18:45+00:00",
  "sources": [
   "Claude Code updates",
   "OpenAI",
@@ -10,6 +10,13 @@
  ],
  "failed": [],
  "items": [
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Simon Willison",
+   "date": "2027-01-01T23:58:18+00:00",
+   "preview": ""
+  },
   {
    "title": "How to regain control of your feed if you’re sticking with social media",
    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -65,13 +72,6 @@
    "source": "Simon Willison",
    "date": "2026-12-30T01:28:11+00:00",
    "preview": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: 3d-printing , ai , openai , generative-ai , llms"
-  },
-  {
-   "title": "Quoting Amos Wenger",
-   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-   "source": "Simon Willison",
-   "date": "2026-12-30T01:19:23+00:00",
-   "preview": ""
   },
   {
    "title": "60 of our biggest announcements in 2026",
